@@ -1,4 +1,5 @@
 
+import BasketballTracker from '../components/BasketballTracker'
 import BinarizedPreview from '../components/BinarizedPreview'
 import { useParams, Link } from 'react-router-dom'
 import { useState, useEffect } from 'react'
@@ -218,6 +219,11 @@ function PreviewPage() {
         <Alert severity="error" sx={{ mt: 2 }}>
           {error}
         </Alert>
+      )}
+
+      {(filename === 'basketball.mp4' ||
+        filename === 'basketball-720p.mp4') && (
+        <BasketballTracker />
       )}
     </Container>
   )
